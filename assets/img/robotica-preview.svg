@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustración de proyecto escolar de robótica</title>
+  <desc id="desc">Robot ilustrado frente a líneas de código y una pista geométrica.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e8d1c7"/><stop offset="1" stop-color="#f3e8dd"/></linearGradient></defs>
+  <rect width="880" height="520" fill="url(#bg)"/>
+  <circle cx="670" cy="116" r="105" fill="#d99a91" opacity=".35"/>
+  <path d="M0 414 264 286l310 234H0z" fill="#d7e1d7"/>
+  <path d="M880 385 604 520h276z" fill="#752f43" opacity=".12"/>
+  <g transform="translate(346 97)">
+    <rect x="0" y="48" width="188" height="184" rx="33" fill="#fffdfa" stroke="#752f43" stroke-width="6"/>
+    <rect x="30" y="86" width="128" height="75" rx="18" fill="#512232"/>
+    <circle cx="72" cy="123" r="10" fill="#f1c6af"/><circle cx="119" cy="123" r="10" fill="#f1c6af"/>
+    <path d="M73 145q23 20 47 0" fill="none" stroke="#f1c6af" stroke-width="5" stroke-linecap="round"/>
+    <path d="M94 48V19m0 0-23 18m23-18 23 18" fill="none" stroke="#752f43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="-17" y="98" width="17" height="60" rx="8" fill="#d99a91"/><rect x="188" y="98" width="17" height="60" rx="8" fill="#d99a91"/>
+    <path d="M49 232v55m90-55v55" stroke="#752f43" stroke-width="15" stroke-linecap="round"/><path d="M30 288h40m52 0h40" stroke="#512232" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <g fill="#752f43" font-family="monospace" font-size="18" font-weight="700" opacity=".76"><text x="94" y="146">if (sensor) {</text><text x="130" y="183">move.forward();</text><text x="94" y="220">}</text><text x="625" y="300">robot.run()</text><text x="625" y="337">team.solve()</text></g>
+  <text x="78" y="450" fill="#512232" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">APRENDER · PROGRAMAR · COLABORAR</text>
+</svg>
+
