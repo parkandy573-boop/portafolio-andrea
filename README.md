@@ -4,9 +4,9 @@ Portafolio web estático para presentar proyectos de informática, habilidades t
 
 ## Vista previa
 
-![Vista de escritorio del portafolio](assets/img/portfolio-preview.png)
+![Vista de escritorio del portafolio](assets/img/portfolio-preview.webp)
 
-![Vista móvil del portafolio](assets/img/portfolio-mobile.png)
+![Vista móvil del portafolio](assets/img/portfolio-mobile.webp)
 
 Las imágenes de los proyectos son ilustraciones creadas para explicar los proyectos; no representan capturas reales ni demos desplegadas.
 
@@ -56,4 +56,5 @@ El tercer proyecto está descrito como plataforma web de restaurantes y proveedo
 ## Publicación e historial
 
 El sitio puede publicarse con GitHub Pages desde la raíz del repositorio o con Vercel/Netlify como sitio estático. Mantén commits pequeños por etapas (estructura, contenido, estilos responsivos, interacciones y documentación) para que el historial refleje el desarrollo real; no fabriques commits retroactivos.
+
 
